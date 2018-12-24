@@ -13,5 +13,4 @@ close by and in line to be hit.
 
 Even though the basic idea is fairly general in many ways, the most direct 
 inspiration for the blade trap is from 
-[https://zelda.gamepedia.com/Blade_Trap](The Legend of Zelda game series)
-.
+[The Legend of Zelda game series](https://zelda.gamepedia.com/Blade_Trap) .
