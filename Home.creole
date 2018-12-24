@@ -19,7 +19,7 @@ more deadly enemies appear.
 [[illithid]] \\
 [[lizalfos]] \\
 [[manticore]] \\
-[[outerthing]] \\
+[[outer thing]] \\
 [[petrified]] \\
 [[rakshasa]] \\
 [[revenant]] \\
