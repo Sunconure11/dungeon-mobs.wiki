@@ -4,4 +4,4 @@ Vescavors are evil, intelligent insects.  They have the ability to create extrem
 
 ## Origin
 
-As far as I can tell GnomeWorks got this monster form the table top roleplayer game [Pathfinder](http://aonprd.com/MonsterDisplay.aspx?ItemName=Vescavor%20Swarm).
+As far as I can tell GnomeWorks got this monster from the tabletop roleplaying game [Pathfinder](http://aonprd.com/MonsterDisplay.aspx?ItemName=Vescavor%20Swarm).
