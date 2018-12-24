@@ -12,7 +12,6 @@ more deadly enemies appear.
 [[cave fisher]] \\
 [[cockatrice]] \\
 [[destrachan]] \\
-[[eldermob]] \\
 [[fallen angel]] \\
 [[ghoul]] \\
 [[hook horror]] \\
@@ -20,6 +19,7 @@ more deadly enemies appear.
 [[lizalfos]] \\
 [[manticore]] \\
 [[nether hound]] \\
+[[outerthing]] \\
 [[petrified]] \\
 [[rakshasa]] \\
 [[revenant]] \\
