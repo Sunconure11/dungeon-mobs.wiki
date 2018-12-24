@@ -11,7 +11,7 @@ just be sure you can take cover from its attacks.
 ## Origin 
 
 The [beholder comes from Dungeons & Dragons](https://en.wikipedia.org/wiki/Beholder_(Dungeons_%26_Dragons)) 
-and has been in D&D since 1972.
+and has been in D&D since 1975.
 
 ## Trivia 
 
