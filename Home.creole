@@ -1,0 +1,37 @@
+= Dungeon Mobs =
+
+This is Dungeon Mobs, a mod originally created by GnomeWorks.  Here the mobs have 
+one purpose, to kill players.  Put differently, they are here to add challenge to 
+your game.  With Dungeon Mobs the deeper you go the harder it gets as tougher and 
+more deadly enemies appear.
+
+== The Mobs ==
+
+[[beholder]] \\
+[[blade trap]] \\
+[[cave fisher]] \\
+[[cockatrice]] \\
+[[destrachan]] \\
+[[eldermob]] \\
+[[fallen angel]] \\
+[[ghoul]] \\
+[[hook horror]] \\
+[[illithid]] \\
+[[lizalfos]] \\
+[[manticore]] \\
+[[nether hound]] \\
+[[petrified]] \\
+[[rakshasa]] \\
+[[revenant]] \\
+[[rust monster]] \\
+[[shrieker]] \\
+[[thoqqua]] \\
+[[troll]] \\
+[[umber hulk]] \\
+[[vampire]] \\
+[[vescavor]] \\
+
+
+
+
+
