@@ -1,6 +1,6 @@
 # Vescavor
 
-Vescavors are evil, intelligent insects.  They have the ability to extremely loud and disorienting sounds that will cause confusion in the play. While affected by confusion the players controls will not respond as expected, making the game dangerously hard to control.
+Vescavors are evil, intelligent insects.  They have the ability to create extremely loud and disorienting sounds that will cause confusion in the player. While affected by confusion the player's controls will not respond as expected, making the game dangerously hard to play.
 
 ## Origin
 
