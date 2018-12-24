@@ -13,12 +13,12 @@ more deadly enemies appear.
 [[cockatrice]] \\
 [[destrachan]] \\
 [[fallen angel]] \\
-[[ghoul]] \\
-[[hook horror]] \\
+[[ghoul]] \\ 
+[[hell hound]] \\ 
+[[hook horror]] \\ 
 [[illithid]] \\
 [[lizalfos]] \\
 [[manticore]] \\
-[[nether hound]] \\
 [[outerthing]] \\
 [[petrified]] \\
 [[rakshasa]] \\
