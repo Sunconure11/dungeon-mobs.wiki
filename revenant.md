@@ -1,7 +1,7 @@
 # Revenant
 
 There are trolls, and then there are _trolls_, and the revenant is here to troll _you_!  Do 
-not be fooled, no everything is what it appears to be.
+not be fooled, not everything is what it appears to be.
 
 Revenants are evil, undead spirits.  By day they wander harmlessly as invisible, intangible 
 spirits.  At night they are able to materialize, taking the form of a zombie.  But watch out, 
