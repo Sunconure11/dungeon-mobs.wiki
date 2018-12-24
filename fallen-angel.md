@@ -16,6 +16,4 @@ A fight with one is a classic boss-like extended dual.
 The fallen angel was originally developed for a different mod that was discontinued. 
 They are based on the [dark bishops](https://doom.fandom.com/wiki/Dark_bishop) 
 (also [here](http://heretic.wikia.com/wiki/Dark_Bishop)) from the game _Hexen: Beyond Heretic_, 
-but were renamed, re-themed, and toughened into more of a mini-boss.  
-There actually was a monster called a [fallen angel](http://heretic.wikia.com/wiki/Fallen_Angel) 
-in _Hexen II_.
+but were renamed, re-themed, and toughened into more of a mini-boss. There actually was a monster called a [fallen angel](http://heretic.wikia.com/wiki/Fallen_Angel) in _Hexen II_.
