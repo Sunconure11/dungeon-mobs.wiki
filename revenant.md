@@ -6,8 +6,8 @@ not be fooled, not everything is what it appears to be.
 Revenants are evil, undead spirits.  By day they wander harmlessly as invisible, intangible 
 spirits.  At night they are able to materialize, taking the form of a zombie.  But watch out, 
 they are far more dangerous than zombies.  They are faster, tougher, and can jump at the player,
-poisoning the with Wither II.  Some revenants will also have an extra buff, randomly determined 
-when they spawn.  At dawn the dematerialize, no matter the light level.
+poisoning their victim with Wither II.  Some revenants will also have an extra buff, randomly determined 
+when they spawn.  At dawn they dematerialize, no matter the light level.
 
 # Origin
 
