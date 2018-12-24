@@ -20,7 +20,6 @@ more deadly enemies appear.
 [[lizalfos]] \\
 [[manticore]] \\
 [[outer thing]] \\
-[[petrified]] \\
 [[rakshasa]] \\
 [[revenant]] \\
 [[rust monster]] \\
