@@ -7,5 +7,5 @@ Of course, unlike humanoids - or similarly-shaped undead - that seems only able 
 
 ## Origin
 
-The manticore comes from [Persion legend](https://en.wikipedia.org/wiki/Manticore), though belief in them became common in Europe in ancient times.  Tthe idea to include them seems have come from the appearance of manticores in [Dungeons & Dragons](http://www.d20srd.org/srd/monsters/manticore.htm).  Unlike D&D manticore (but like Person manticores), these manticores don't fly.
+The manticore comes from [Persian legend](https://en.wikipedia.org/wiki/Manticore), though belief in them became common in Europe in ancient times.  Tthe idea to include them seems have come from the appearance of manticores in [Dungeons & Dragons](http://www.d20srd.org/srd/monsters/manticore.htm).  Unlike D&D manticore (but like Persian manticores), these manticores don't fly.
 
