@@ -19,5 +19,5 @@ looked like mere zombies from a distance. In newer game version revenants are pr
 completely different creature.
 
 Originally, revenants were dead who returned from the grave in, often for revenge on the living 
-or pure cruelty.  They slept in their graves by day and could be killed by burning their hearts.  
+or pure cruelty.  They slept in their graves by day and could be killed by burning their hearts. 
 Belief in revenants was common in medieval western Europe.
