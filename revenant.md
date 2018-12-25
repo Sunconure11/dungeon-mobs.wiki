@@ -18,5 +18,6 @@ so evil that all plants and small animals near by would die when they came near.
 looked like mere zombies from a distance. In newer game version revenants are practically a 
 completely different creature.
 
-Originally, revenants were dead who returned from the grave, often for revenge on the living 
-or pure cruelty.  They slept in their graves by day and could be killed by burning their hearts.
+Originally, revenants were dead who returned from the grave in, often for revenge on the living 
+or pure cruelty.  They slept in their graves by day and could be killed by burning their hearts.  
+Believe in revenants was common in medieval western Europe.
