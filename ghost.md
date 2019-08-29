@@ -8,6 +8,4 @@ have something magical if you want to take one down.
 ## Origin
 It is a common trope in RPGs that certain creatures can only be harmed by magic 
 or magical weapons -- and a reasonable one for creatures without physical bodies.
-The ghost was added specifically to embody that trope.  D&D monster manuals are 
-full of creatures which can only be hit by magical weapons, one of which is 
-the ghost.
+The ghost was added specifically to embody that trope.
