@@ -13,6 +13,7 @@ more deadly enemies appear.
 [[cockatrice]] \\
 [[destrachan]] \\
 [[fallen angel]] \\
+[[ghost]] \\ 
 [[ghoul]] \\ 
 [[hell hound]] \\ 
 [[hook horror]] \\ 
