@@ -9,6 +9,11 @@ Unlike the mindless zombie and wrathful revenant, vampires are interested in pre
 
 Do I really need to explain where I heard about vampires?  I hope not, though some specifics were influenced by Dungeons & Dragons, especially the regeneration.
 
+## Hardcore Vampires
+
+There is a config option to allow vampires to drain xp levels from the player.  This is based on vampires from 
+Dungeons & Dragons, but is off by default since combat and levels are quite different between games.
+
 ## Trivia
 
-The vampires skin is a modified version of the update modder's (JaredBGreat) skin.
+The vampire skin is a modified version of the update modder's (JaredBGreat) skin.
