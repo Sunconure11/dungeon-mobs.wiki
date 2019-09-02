@@ -8,7 +8,3 @@ In addition to their overly sensitive nature, thoqquas are dangerous even with t
 # Origin
 
 Thoqquas are a more obscure monster from [Dungeons & Dragons](http://www.d20srd.org/srd/monsters/thoqqua.htm).
-
-# Trivia
-
-Thoqquas use to actually turn smooth stone into lava source blocks.  After the thoqqua died the lava would convert to a kind of magma that would randomly turn back into smooth stone. This was broken in the update, so they now turn stone directly into hot magma which will then slowly (randomly) turn back.
